@@ -1,0 +1,62 @@
+{
+  "empleados": {
+    "min": 15.0,
+    "max": 1594.0,
+    "median": 92.0
+  },
+  "superficie_m2": {
+    "min": 500.0,
+    "max": 101623.0,
+    "median": 4675.5
+  },
+  "antiguedad_anios": {
+    "min": 1.0,
+    "max": 60.0,
+    "median": 18.0
+  },
+  "produccion_ton_anual": {
+    "min": 429.0,
+    "max": 182363.0,
+    "median": 6887.5
+  },
+  "consumo_electricidad_MWh": {
+    "min": 50.0,
+    "max": 24711.0,
+    "median": 613.5
+  },
+  "consumo_gas_m3": {
+    "min": 2671.0,
+    "max": 5874905.0,
+    "median": 99455.0
+  },
+  "consumo_diesel_litros": {
+    "min": 1494.0,
+    "max": 254297.0,
+    "median": 14846.5
+  },
+  "pct_energia_renovable": {
+    "min": 0.0,
+    "max": 60.0,
+    "median": 0.0
+  },
+  "tiene_cogeneracion": {
+    "min": 0.0,
+    "max": 1.0,
+    "median": 0.0
+  },
+  "sectores": [
+    "acero",
+    "alimentos",
+    "cemento",
+    "papel",
+    "quimica",
+    "textil"
+  ],
+  "paises": [
+    "AR",
+    "BR",
+    "CL",
+    "MX",
+    "UY"
+  ]
+}
